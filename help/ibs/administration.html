@@ -112,7 +112,7 @@
 <thead><tr><th scope="col">Role</th><th scope="col">Access</th></tr></thead>
 <tbody>
 <tr><td>Admin</td><td>Every permission in the system</td></tr>
-<tr><td>Staff</td><td>Everything except Users, Settings, Roles, Branches, Audit Log, Stock Transfers, Back-date Sales, Edit / Void Sales, View Profit, Reverse / Edit Account Transfers, Record Opening Debts After Go-Live, Write Off Customer Debts, and Set Off Customer and Supplier Debts</td></tr>
+<tr><td>Staff</td><td>Everything except Users, Settings, Roles, Branches, Audit Log, Stock Transfers, Back-date Sales, Edit / Void Sales, View Profit, Reverse / Edit Account Transfers, Back-date Account Transfers, Record Opening Debts After Go-Live, Write Off Customer Debts, and Set Off Customer and Supplier Debts</td></tr>
 <tr><td>Cashier</td><td>POS and Sales (Access Sales / POS) with Give Discounts at the POS, plus View Reports, Export Data, and See Cost Prices — none of the management permissions. On Core and Growth, also Count Cash while Settings → “Cashiers can count the cash” is on.</td></tr>
 </tbody></table></div>
 <h3 id="roles-and-permissions-full-permission-reference">Full permission reference<a class="anchor" href="#roles-and-permissions-full-permission-reference" aria-label="Link to this section">#</a></h3>
@@ -149,6 +149,7 @@
 <tr><td>sales.discount</td><td>Give Discounts at the POS: line and sale discounts, on proformas, and in the sales import. A converted proforma keeps its discount (<a href="point-of-sale-pos.html#recording-a-sale">section 3.1</a>)</td></tr>
 <tr><td>financial_accounts.access</td><td>Access Financial Accounts</td></tr>
 <tr><td>transfers.edit</td><td>Reverse / Edit Account Transfers (<a href="financial-accounts.html#account-ledger">section 15.4</a>)</td></tr>
+<tr><td>transfers.backdate</td><td>Back-date Account Transfers (<a href="financial-accounts.html#moving-funds-between-accounts">section 15.3</a>)</td></tr>
 <tr><td>cash.count</td><td>Count Cash: count a drawer at closing (<a href="financial-accounts.html#counting-the-cash">section 15.5</a>)</td></tr>
 <tr><td>expenses.manage</td><td>Manage Expenses</td></tr>
 <tr><td>expenses.delete</td><td>Delete Expenses</td></tr>
@@ -235,7 +236,7 @@
   <a class="pager-next" href="plan-tiers-and-feature-availability.html"><span class="pager-dir">Next</span><span class="pager-title">Plan Tiers &amp; Feature Availability</span></a>
 </nav>
   <footer class="site-footer">
-  <p class="footer-manual">IBS Business Management user manual · Version 1.12 · November 2026</p>
+  <p class="footer-manual">IBS Business Management user manual · Version 1.13 · November 2026</p>
   <p class="footer-links"><a href="https://ibsolutionsglobal.com/">ibsolutionsglobal.com</a><a href="mailto:info@ibsolutionsglobal.com">info@ibsolutionsglobal.com</a></p>
   <p class="footer-base">© 2026 Implant Business Solutions (IB Solutions Global), Accra</p>
 </footer>
@@ -245,7 +246,7 @@
   <ol><li class="lvl-2"><a href="#users">Users</a></li><li class="lvl-3"><a href="#users-creating-a-user">Creating a user</a></li><li class="lvl-3"><a href="#users-managing-an-existing-user">Managing an existing user</a></li><li class="lvl-2"><a href="#roles-and-permissions">Roles &amp; Permissions</a></li><li class="lvl-3"><a href="#roles-and-permissions-built-in-role-defaults">Built-in role defaults</a></li><li class="lvl-3"><a href="#roles-and-permissions-full-permission-reference">Full permission reference</a></li><li class="lvl-2"><a href="#branches">Branches</a></li><li class="lvl-2"><a href="#audit-log">Audit Log</a></li><li class="lvl-2"><a href="#settings">Settings</a></li><li class="lvl-2"><a href="#subscription">Subscription</a></li><li class="lvl-3"><a href="#subscription-renewing">Renewing</a></li></ol>
 </aside>
 </div>
-<script src="search-index.js?v=3a290ddd" defer></script>
+<script src="search-index.js?v=eb767d8c" defer></script>
 <script src="../assets/help.js?v=84e48b29" defer></script>
 </body>
 </html>
