@@ -12,8 +12,8 @@
 #   SSH_HOST, SSH_PORT, SSH_USER, DEPLOY_PATH (the web root, ending in "/"),
 #   SSH_KNOWN_HOSTS (the server's host key lines, if they ever change)
 #
-# index.html, 404.html, .htaccess, assets/ and help/ (the user manuals) are
-# uploaded. Files already on the server that this workflow didn't upload are
+# index.html, 404.html, .htaccess, assets/, help/ (the user manuals) and
+# the legal pages (terms/, privacy/, refunds/) are uploaded. Files already on the server that this workflow didn't upload are
 # never deleted: the app subdomains' folders live in the same web root.
 name: Deploy website
 
@@ -50,14 +50,18 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      # index.html links site.css?v=dev and site.js?v=dev. Swap "dev" for
-      # this commit, so a cached old stylesheet or script is never used
-      # with a newer page.
+      # index.html links site.css?v=dev and site.js?v=dev, and the legal
+      # pages link legal.css?v=dev. Swap "dev" for this commit, so a cached
+      # old stylesheet or script is never used with a newer page.
       - name: Stamp the CSS and JS links with this commit
         run: |
           v="${GITHUB_SHA::7}"
           sed -i "s/site\.css?v=dev/site.css?v=$v/; s/site\.js?v=dev/site.js?v=$v/" index.html
           test "$(grep -c "?v=$v" index.html)" -eq 2
+          for f in terms/index.html privacy/index.html refunds/index.html; do
+            sed -i "s/legal\.css?v=dev/legal.css?v=$v/" "$f"
+            grep -q "legal\.css?v=$v" "$f"
+          done
 
       - name: Set up SSH
         env:
@@ -100,5 +104,5 @@ jobs:
           rsync --recursive --perms --chmod=D755,F644 --compress --checksum \
             --itemize-changes --stats $flags \
             --exclude='.git*' --exclude='.help-site-build' \
-            index.html 404.html .htaccess assets help \
+            index.html 404.html .htaccess assets help terms privacy refunds \
             "server:$DEPLOY_PATH"
