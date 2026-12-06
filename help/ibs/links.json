@@ -300,6 +300,14 @@
     "title": "Paying a supplier"
   },
   {
+    "href": "suppliers.html#supplier-transactions",
+    "title": "7.4 Supplier Transactions"
+  },
+  {
+    "href": "suppliers.html#supplier-transactions-correcting-an-older-payment",
+    "title": "Correcting an older payment"
+  },
+  {
     "href": "products-and-categories.html",
     "title": "Chapter 8: Products & Categories"
   },
