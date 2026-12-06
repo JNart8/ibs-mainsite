@@ -184,6 +184,10 @@
     "title": "Bonus credit"
   },
   {
+    "href": "purchases.html#supplier-bonuses-paying-earlier-purchases-with-bonus-credit",
+    "title": "Paying earlier purchases with bonus credit"
+  },
+  {
     "href": "purchases.html#supplier-bonuses-where-bonuses-show",
     "title": "Where bonuses show"
   },
@@ -260,22 +264,6 @@
     "title": "While part of a sale is written off"
   },
   {
-    "href": "customers.html#contra-a-customer-who-is-also-a-supplier",
-    "title": "6.5 Contra: a customer who is also a supplier"
-  },
-  {
-    "href": "customers.html#contra-a-customer-who-is-also-a-supplier-recording-a-contra",
-    "title": "Recording a contra"
-  },
-  {
-    "href": "customers.html#contra-a-customer-who-is-also-a-supplier-what-it-does",
-    "title": "What it does"
-  },
-  {
-    "href": "customers.html#contra-a-customer-who-is-also-a-supplier-reversing-a-contra",
-    "title": "Reversing a contra"
-  },
-  {
     "href": "suppliers.html",
     "title": "Chapter 7: Suppliers"
   },
@@ -298,6 +286,14 @@
   {
     "href": "suppliers.html#opening-debts-paying-a-supplier",
     "title": "Paying a supplier"
+  },
+  {
+    "href": "suppliers.html#supplier-transactions",
+    "title": "7.4 Supplier Transactions"
+  },
+  {
+    "href": "suppliers.html#supplier-transactions-correcting-an-older-payment",
+    "title": "Correcting an older payment"
   },
   {
     "href": "products-and-categories.html",
@@ -818,10 +814,6 @@
   {
     "href": "frequently-asked-questions.html#our-supplier-gave-us-free-goods-how-do-i-record-them",
     "title": "Our supplier gave us free goods. How do I record them?"
-  },
-  {
-    "href": "frequently-asked-questions.html#a-business-we-sell-to-also-sells-to-us-can-we-cancel-out-what-we-owe-each-other",
-    "title": "A business we sell to also sells to us. Can we cancel out what we owe each other?"
   },
   {
     "href": "frequently-asked-questions.html#a-switch-in-settings-optional-features-says-its-included-in-another-plan",
