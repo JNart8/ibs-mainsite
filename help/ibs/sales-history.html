@@ -188,8 +188,8 @@
 <h3 id="importing-past-sales-what-happens">What happens<a class="anchor" href="#importing-past-sales-what-happens" aria-label="Link to this section">#</a></h3>
 <ul>
 <li>Sales are recorded oldest first, at your active branch, and each goes through the same checks as the POS: enough undamaged stock (not expired, if your settings refuse expired stock), walk-in customers pay in full, deposits, and credit limits.</li>
-<li>Stock comes off your branch, and a credit sale adds to what the customer owes, dated sale_date, so the reports for those days include them. The money goes into the account too, but shows in the account's ledger on the day you import, as for any back-dated sale.</li>
-<li>A sale that fails a check is skipped and listed with the reason; the rest are imported. Fix the skipped ones and import a file with only those.</li>
+<li>Stock comes off your branch, and a credit sale adds to what the customer owes, dated sale_date, so the reports for those days include them. The money goes into the account too, and the account's ledger shows it on sale_date as well (a sale dated today shows at the time you import it).</li>
+<li>If any row of a receipt has an error, the preview marks all of that receipt's rows and none of them are imported, so a sale is never recorded with items missing. A sale that fails a check when it is imported is skipped and listed with the reason; the rest are imported. Fix the skipped ones and import a file with only those.</li>
 <li>Imported sales appear in Sales History like any other sale, and the import is recorded in the Audit Log.</li>
 </ul>
 <aside class="callout callout-note"><p class="callout-label"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 9v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="10" cy="6.25" r="1" fill="currentColor"/></svg><span>Note</span></p><div class="callout-body"><p>Importing the same file twice records the sales twice.</p>
@@ -211,7 +211,7 @@
   <ol><li class="lvl-2"><a href="#finding-a-sale">Finding a sale</a></li><li class="lvl-2"><a href="#what-you-can-do-with-a-sale">What you can do with a sale</a></li><li class="lvl-2"><a href="#recording-a-payment-against-a-sale">Recording a payment against a sale</a></li><li class="lvl-2"><a href="#editing-a-sale">Editing a sale</a></li><li class="lvl-2"><a href="#voiding-a-sale">Voiding a sale</a></li><li class="lvl-2"><a href="#proforma-invoices">Proforma invoices</a></li><li class="lvl-3"><a href="#proforma-invoices-turning-it-on">Turning it on</a></li><li class="lvl-3"><a href="#proforma-invoices-creating-a-proforma">Creating a proforma</a></li><li class="lvl-3"><a href="#proforma-invoices-printing-and-sending-it">Printing and sending it</a></li><li class="lvl-3"><a href="#proforma-invoices-editing-expiry-and-cancelling">Editing, expiry, and cancelling</a></li><li class="lvl-3"><a href="#proforma-invoices-converting-it-to-a-sale">Converting it to a sale</a></li><li class="lvl-3"><a href="#proforma-invoices-the-proformas-list">The Proformas list</a></li><li class="lvl-2"><a href="#importing-past-sales">Importing past sales</a></li><li class="lvl-3"><a href="#importing-past-sales-before-you-import">Before you import</a></li><li class="lvl-3"><a href="#importing-past-sales-importing-the-file">Importing the file</a></li><li class="lvl-3"><a href="#importing-past-sales-the-columns">The columns</a></li><li class="lvl-3"><a href="#importing-past-sales-what-happens">What happens</a></li></ol>
 </aside>
 </div>
-<script src="search-index.js?v=5744a0e7" defer></script>
+<script src="search-index.js?v=f2829582" defer></script>
 <script src="../assets/help.js?v=84e48b29" defer></script>
 </body>
 </html>

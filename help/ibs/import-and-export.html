@@ -96,7 +96,7 @@
 <tr><td>Products</td><td>sku, name, category, supplier, selling_price. Category and supplier must already exist (supplier by company name or code). current_stock is set at your active branch. Blank cost_price = 0, reorder_level = 10, unit = pcs.</td></tr>
 <tr><td>Suppliers</td><td>company_name — plus phone for a new supplier, which can't match another supplier's phone. Optional tin.</td></tr>
 <tr><td>Customers</td><td>full_name, phone. Matched by phone, which must be unique. Optional tin.</td></tr>
-<tr><td>Purchases</td><td>supplier, sku, quantity, unit_cost. Rows sharing supplier + invoice_number become one purchase. payment_method is cash / mobile / bank / cheque / credit (blank = credit). payment_account is an account name or number (blank = your branch's account for that method). Stock is received at your active branch.</td></tr>
+<tr><td>Purchases</td><td>supplier, sku, quantity, unit_cost. Rows sharing supplier + invoice_number become one purchase. payment_method is cash / mobile / bank / cheque / credit (blank = credit). payment_account is an account name or number (blank = your branch's account for that method). Stock is received at your active branch. A paid invoice needs the money in its account (invoices earlier in the file count); one that can't be paid is skipped and the rest are imported.</td></tr>
 <tr><td>Customer opening debts</td><td>customer, amount, owing_since. One row per amount owed; customer is a phone or customer code. See <a href="customers.html#opening-debts">section 6.3</a>.</td></tr>
 <tr><td>Supplier opening debts</td><td>supplier, amount, owing_since. Supplier by company name or code. See <a href="suppliers.html#opening-debts">section 7.3</a>.</td></tr>
 <tr><td>Sales</td><td>sale_date, sku, quantity. Sales made between a stock count and your first day on IBS; rows sharing a receipt_number become one sale. Optional truck_number, driver_name, and driver_phone while truck &amp; driver is on. Needs Back-date Sales. See <a href="sales-history.html#importing-past-sales">section 4.7</a>.</td></tr>
@@ -130,7 +130,7 @@
   <ol><li class="lvl-2"><a href="#importing-data">Importing data</a></li><li class="lvl-2"><a href="#exporting-data">Exporting data</a></li></ol>
 </aside>
 </div>
-<script src="search-index.js?v=5744a0e7" defer></script>
+<script src="search-index.js?v=f2829582" defer></script>
 <script src="../assets/help.js?v=84e48b29" defer></script>
 </body>
 </html>
