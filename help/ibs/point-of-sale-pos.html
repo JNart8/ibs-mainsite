@@ -48,7 +48,7 @@
     <ol class="nav-chapters">
 <li><a href="introduction.html"><span class="n">1</span><span>Introduction</span></a></li>
 <li><a href="getting-started.html"><span class="n">2</span><span>Getting Started</span></a></li>
-<li class="is-current"><a href="point-of-sale-pos.html" aria-current="page"><span class="n">3</span><span>Point of Sale (POS)</span></a><ol class="nav-sections"><li><a href="#recording-a-sale"><span class="n">3.1</span>Recording a sale</a></li><li><a href="#walk-in-customers-credit-and-deposits"><span class="n">3.2</span>Walk-in customers, credit, and deposits</a></li><li><a href="#selling-products-tracked-by-batch-and-expiry"><span class="n">3.3</span>Selling products tracked by batch and expiry</a></li><li><a href="#back-dating-a-sale"><span class="n">3.4</span>Back-dating a sale</a></li><li><a href="#selling-damaged-stock"><span class="n">3.5</span>Selling damaged stock</a></li><li><a href="#selling-services"><span class="n">3.6</span>Selling services</a></li></ol></li>
+<li class="is-current"><a href="point-of-sale-pos.html" aria-current="page"><span class="n">3</span><span>Point of Sale (POS)</span></a><ol class="nav-sections"><li><a href="#recording-a-sale"><span class="n">3.1</span>Recording a sale</a></li><li><a href="#walk-in-customers-credit-and-deposits"><span class="n">3.2</span>Walk-in customers, credit, and deposits</a></li><li><a href="#selling-products-tracked-by-batch-and-expiry"><span class="n">3.3</span>Selling products tracked by batch and expiry</a></li><li><a href="#back-dating-a-sale"><span class="n">3.4</span>Back-dating a sale</a></li><li><a href="#selling-damaged-stock"><span class="n">3.5</span>Selling damaged stock</a></li><li><a href="#selling-services"><span class="n">3.6</span>Selling services</a></li><li><a href="#scanning-with-a-phone"><span class="n">3.7</span>Scanning with a phone</a></li></ol></li>
 <li><a href="sales-history.html"><span class="n">4</span><span>Sales History</span></a></li>
 <li><a href="purchases.html"><span class="n">5</span><span>Purchases</span></a></li>
 <li><a href="customers.html"><span class="n">6</span><span>Customers</span></a></li>
@@ -86,7 +86,7 @@
 <ol>
 <li>Open “POS” from the top menu.</li>
 <li>Choose the customer. Depending on your settings, the sale starts on “Walk-in Customer” or with no customer selected; search for and select a registered customer to tie the sale to their account.</li>
-<li>Find products: type into the search box (by name, SKU, or barcode), scan a barcode, or tap a tile in the product grid — you can also filter the grid by category tab. A scanned item goes straight into the cart.</li>
+<li>Find products: type into the search box (by name, SKU, or barcode), scan a barcode, or tap a tile in the product grid — you can also filter the grid by category tab. A scanned item goes straight into the cart. No barcode scanner? Tap “📷 Scan” to use the phone’s camera (<a href="#scanning-with-a-phone">section 3.7</a>).</li>
 <li>For each item added to the cart, adjust the quantity with the + / − buttons or by typing a number, and add a per-line discount if needed. Discounts need the Give Discounts at the POS permission; without it the discount boxes are greyed out.</li>
 <li>Review the Subtotal, apply an overall Discount if needed, and confirm the Total. If your business charges tax on sales, a Tax row with its rate sits above the Total (<a href="tax.html#tax-at-the-pos">section 12.3</a>).</li>
 <li>Choose a Payment Method: 💵 Cash, 📱 Mobile, 🏦 Bank, 💰 Deposit, or 📝 Credit.</li>
@@ -140,6 +140,52 @@
 <li>Quantities, discounts, tax, payment, and the receipt work as for any product, and one sale can mix products and services.</li>
 <li>Voiding a sale puts its products back into stock; its services have no stock to return.</li>
 </ul>
+<h2 id="scanning-with-a-phone"><span class="num">3.7</span> Scanning with a phone<a class="anchor" href="#scanning-with-a-phone" aria-label="Link to this section">#</a></h2>
+<p>You don’t need a barcode scanner: a phone’s camera can read barcodes. There is nothing to download. On the phone, open your usual IBS address in Chrome (Android) or Safari (iPhone) and log in, as on a computer.</p>
+<h3 id="scanning-with-a-phone-scanning-on-the-phone">Scanning on the phone<a class="anchor" href="#scanning-with-a-phone-scanning-on-the-phone" aria-label="Link to this section">#</a></h3>
+<ol>
+<li>Open POS and tap “📷 Scan” beside the search box.</li>
+<li>The first time, the phone asks if this site can use the camera. Tap Allow.</li>
+<li>Point the camera at the barcode on the pack, inside the white box. When it reads it, the phone beeps and a green message says “Added” with the product’s name. The item is now in the cart.</li>
+<li>Scan the next item. The camera stays open until you tap “Done.”</li>
+</ol>
+<ul>
+<li>Holding a pack in front of the camera adds it once. To sell two, move it away and scan it again, or change the quantity in the cart.</li>
+<li>A red message means nothing was added: no product has that barcode, or the item is out of stock here. To give a product its barcode, see <a href="products-and-categories.html#adding-a-product">section 8.1</a>.</li>
+<li>Only a product whose barcode or SKU is exactly the code scanned is added, never one that just has those numbers in its name.</li>
+<li>In a dark shop, tap “🔦 Light” to switch on the phone’s torch (on phones that allow it).</li>
+</ul>
+<p><strong>Selling on a phone. </strong>On a phone the cart is below the products. While it has items, a bar at the bottom of the screen shows how many and the total: tap “View cart” to go to it and complete the sale.</p>
+<h3 id="scanning-with-a-phone-using-a-phone-as-the-scanner-for-a-computer">Using a phone as the scanner for a computer<a class="anchor" href="#scanning-with-a-phone-using-a-phone-as-the-scanner-for-a-computer" aria-label="Link to this section">#</a></h3>
+<p>If you sell at a computer that has no barcode scanner, a phone can do the scanning: whatever the phone scans goes into the sale on the computer.</p>
+<ol>
+<li>On the computer, open POS and click “📱 Pair phone.” A QR code appears.</li>
+<li>On the phone, open the camera app, point it at the QR code, and open the link it shows. You don’t log in on the phone.</li>
+<li>When the computer says “🟢 Phone connected,” click Close.</li>
+<li>On the phone, tap “📷 Start scanning” and scan the items. Each one appears in the cart on the computer within a second, with a message at the top of the screen saying what was added.</li>
+</ol>
+<ul>
+<li>While a phone is paired, the button on the computer says “Phone connected” (or “Phone paired” while the phone’s scanning page isn’t open). Click it to show the QR code again, or to Unpair.</li>
+<li>Items scanned while a receipt is showing go into the next sale.</li>
+<li>The pairing ends when you click Unpair, log out, pair again, or after 8 hours. The phone then says the pairing has ended: click “📱 Pair phone” on the computer and scan the new QR code.</li>
+<li>The paired phone can only send barcodes to that computer’s POS. It can’t see prices, stock, sales, or anything else in IBS.</li>
+<li>One phone at a time can be paired with each user’s POS.</li>
+</ul>
+<h3 id="scanning-with-a-phone-scanning-on-other-screens">Scanning on other screens<a class="anchor" href="#scanning-with-a-phone-scanning-on-other-screens" aria-label="Link to this section">#</a></h3>
+<p>The same “📷 Scan” button is on these screens:</p>
+<ul>
+<li>Inventory → Products → Add Product, and Edit Product: Scan fills in the Barcode box (<a href="products-and-categories.html#adding-a-product">section 8.1</a>).</li>
+<li>Inventory → Products, and Inventory → Stock Management: Scan finds the product.</li>
+<li>Finance → Purchases → New Purchase, and editing a purchase: Scan adds each item to the purchase, the same way as at the POS (<a href="purchases.html#recording-a-purchase">section 5.2</a>).</li>
+</ul>
+<h3 id="scanning-with-a-phone-if-there-is-no-scan-button-or-the-camera-wont-open">If there is no Scan button, or the camera won’t open<a class="anchor" href="#scanning-with-a-phone-if-there-is-no-scan-button-or-the-camera-wont-open" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>The camera only works when the IBS address starts with https. If IBS runs on a computer in your shop and you open it over Wi-Fi with an address that starts with http, the Scan button doesn’t show. Ask your provider.</li>
+<li>If you tapped Block when the phone asked about the camera, allow the camera for this site in the browser’s settings, then reload the page.</li>
+<li>If the camera is in use by another app, close that app and tap Scan again.</li>
+<li>On a computer without a camera, Scan says no camera was found. Use a barcode scanner, or pair a phone.</li>
+<li>If the Pair phone box shows a yellow warning, the phone won’t be able to use that link, and the warning says why. Ask your provider.</li>
+</ul>
 
   </article>
   <nav class="pager" aria-label="Previous and next chapters">
@@ -147,17 +193,17 @@
   <a class="pager-next" href="sales-history.html"><span class="pager-dir">Next</span><span class="pager-title">Sales History</span></a>
 </nav>
   <footer class="site-footer">
-  <p class="footer-manual">IBS Business Management user manual · Version 1.15 · December 2026</p>
+  <p class="footer-manual">IBS Business Management user manual · Version 1.16 · December 2026</p>
   <p class="footer-links"><a href="https://ibsolutionsglobal.com/">ibsolutionsglobal.com</a><a href="mailto:info@ibsolutionsglobal.com">info@ibsolutionsglobal.com</a></p>
   <p class="footer-base">© 2026 Implant Business Solutions (IB Solutions Global), Accra</p>
 </footer>
 </main>
 <aside class="on-this-page" aria-label="On this page">
   <p class="otp-title">On this page</p>
-  <ol><li class="lvl-2"><a href="#recording-a-sale">Recording a sale</a></li><li class="lvl-2"><a href="#walk-in-customers-credit-and-deposits">Walk-in customers, credit, and deposits</a></li><li class="lvl-2"><a href="#selling-products-tracked-by-batch-and-expiry">Selling products tracked by batch and expiry</a></li><li class="lvl-2"><a href="#back-dating-a-sale">Back-dating a sale</a></li><li class="lvl-2"><a href="#selling-damaged-stock">Selling damaged stock</a></li><li class="lvl-2"><a href="#selling-services">Selling services</a></li></ol>
+  <ol><li class="lvl-2"><a href="#recording-a-sale">Recording a sale</a></li><li class="lvl-2"><a href="#walk-in-customers-credit-and-deposits">Walk-in customers, credit, and deposits</a></li><li class="lvl-2"><a href="#selling-products-tracked-by-batch-and-expiry">Selling products tracked by batch and expiry</a></li><li class="lvl-2"><a href="#back-dating-a-sale">Back-dating a sale</a></li><li class="lvl-2"><a href="#selling-damaged-stock">Selling damaged stock</a></li><li class="lvl-2"><a href="#selling-services">Selling services</a></li><li class="lvl-2"><a href="#scanning-with-a-phone">Scanning with a phone</a></li><li class="lvl-3"><a href="#scanning-with-a-phone-scanning-on-the-phone">Scanning on the phone</a></li><li class="lvl-3"><a href="#scanning-with-a-phone-using-a-phone-as-the-scanner-for-a-computer">Using a phone as the scanner for a computer</a></li><li class="lvl-3"><a href="#scanning-with-a-phone-scanning-on-other-screens">Scanning on other screens</a></li><li class="lvl-3"><a href="#scanning-with-a-phone-if-there-is-no-scan-button-or-the-camera-wont-open">If there is no Scan button, or the camera won’t open</a></li></ol>
 </aside>
 </div>
-<script src="search-index.js?v=f2829582" defer></script>
+<script src="search-index.js?v=ee004a1b" defer></script>
 <script src="../assets/help.js?v=84e48b29" defer></script>
 </body>
 </html>

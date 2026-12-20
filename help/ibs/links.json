@@ -80,6 +80,26 @@
     "title": "3.6 Selling services"
   },
   {
+    "href": "point-of-sale-pos.html#scanning-with-a-phone",
+    "title": "3.7 Scanning with a phone"
+  },
+  {
+    "href": "point-of-sale-pos.html#scanning-with-a-phone-scanning-on-the-phone",
+    "title": "Scanning on the phone"
+  },
+  {
+    "href": "point-of-sale-pos.html#scanning-with-a-phone-using-a-phone-as-the-scanner-for-a-computer",
+    "title": "Using a phone as the scanner for a computer"
+  },
+  {
+    "href": "point-of-sale-pos.html#scanning-with-a-phone-scanning-on-other-screens",
+    "title": "Scanning on other screens"
+  },
+  {
+    "href": "point-of-sale-pos.html#scanning-with-a-phone-if-there-is-no-scan-button-or-the-camera-wont-open",
+    "title": "If there is no Scan button, or the camera won’t open"
+  },
+  {
     "href": "sales-history.html",
     "title": "Chapter 4: Sales History"
   },
@@ -734,6 +754,14 @@
   {
     "href": "frequently-asked-questions.html#a-product-isnt-showing-up-or-wont-go-into-the-cart-at-the-pos",
     "title": "A product isn't showing up, or won't go into the cart, at the POS."
+  },
+  {
+    "href": "frequently-asked-questions.html#theres-no-scan-button-on-my-phone",
+    "title": "There’s no Scan button on my phone."
+  },
+  {
+    "href": "frequently-asked-questions.html#the-phone-says-the-pairing-has-ended",
+    "title": "The phone says the pairing has ended."
   },
   {
     "href": "frequently-asked-questions.html#i-cant-receive-a-transfer-i-dispatched",
